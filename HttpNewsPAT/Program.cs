@@ -44,6 +44,7 @@ namespace HttpNewsPAT
             }
             HttpWebResponse response = (HttpWebResponse)request.GetResponse();
             Debug.WriteLine($"Статус выполнения: {response.StatusCode}");
+
             string responseFromServer = new StreamReader(response.GetResponseStream()).ReadToEnd();
             Console.WriteLine(responseFromServer);
             foreach (Cookie c in response.Cookies)
