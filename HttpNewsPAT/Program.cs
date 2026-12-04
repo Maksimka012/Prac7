@@ -36,6 +36,7 @@ namespace HttpNewsPAT
             string postData = $"login={Login}&password={Password}";
             byte[] Data = Encoding.ASCII.GetBytes(postData);
 
+
             request.ContentLength = Data.Length;
             using (var stream = request.GetRequestStream())
             {
