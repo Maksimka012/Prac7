@@ -28,6 +28,7 @@ namespace HttpNewsPAT
             string url = "http://news.permaviat.ru/ajax/login.php";
             Debug.WriteLine($"Выполняем запрос: {url}");
             HttpWebRequest request = (HttpWebRequest)WebRequest.Create(url);
+            
             request.Method = "POST";
             Cookie cookie = null;
             request.ContentType = "application/x-www-form-urlencoded";
